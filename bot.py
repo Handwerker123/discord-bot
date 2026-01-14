@@ -53,6 +53,9 @@ async def on_member_join(member):
     except:
         print(f"⚠️ Konnte keine DM an {member.name} senden.")
 
-bot.run("MTQ2MDk3MzgyNDk5OTk0ODM0MA.GqM18o.PFv3MzO6XnT96oO__ARyexNab0U4Jz8Cij508k")
+import os
+bot.run(os.getenv("BOT_TOKEN"))
+
+
 
 
